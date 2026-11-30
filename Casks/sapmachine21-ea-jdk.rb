@@ -1,8 +1,8 @@
 cask "sapmachine21-ea-jdk" do
-  version "21.0.14,3"
+  version "21.0.14,4"
   arch arm: "aarch64", intel: "x64"
-  sha256 arm:   "f6591b10b4e6c4feb8d81cbb6e89934a0257760bd5c432858b9693cb106f54c5",
-         intel: "829063faa564c682e6c7be57d436177aac521d1a4b9d9cd18ec9d433eae76db3"
+  sha256 arm:   "10d769fd62d31a1f51b7ffd6a118ef02d03890f66ff9ed3aba289acea7a6cd68",
+         intel: "7ae28ef368e3644a44100ae6ae78ec9ef5c9e7886dbedcf3276dc7cedfa2e846"
 
   url "https://github.com/SAP/SapMachine/releases/download/sapmachine-#{version.before_comma}%2B#{version.after_comma}/sapmachine-jdk-#{version.before_comma}-ea.#{version.after_comma}_macos-#{arch}_bin.dmg"
 
