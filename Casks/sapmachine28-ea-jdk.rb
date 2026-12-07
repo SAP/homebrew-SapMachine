@@ -1,6 +1,6 @@
 cask "sapmachine28-ea-jdk" do
-  version "28,26"
-  sha256 "06536c49431ba75a2fb2687d5e3ff0b202f6c2c5f28947d563a3152e7a40202b"
+  version "28,27"
+  sha256 "e110b22e918a8a631dc1831f8fbcf9619a3dd9d20055b60fa357304f236ee7ab"
 
   depends_on arch: :arm64
 
