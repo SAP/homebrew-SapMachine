@@ -1,6 +1,6 @@
 cask "sapmachine25-ea-jre" do
-  version "25.0.6,6"
-  sha256 "962e9304aa635c05803a2d760baad03aec391c8266029c71ededa099aa17912c"
+  version "25.0.6,7"
+  sha256 "208339b6d2a646ade0ce82dad09de24862d6d2a006f0998e376deacec3f97aca"
 
   depends_on arch: :arm64
 
